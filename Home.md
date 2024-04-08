@@ -1,0 +1,1 @@
+![](https://static.wikia.nocookie.net/fakecountries/images/e/e9/Quandale_Dingle.jpeg/revision/latest?cb=20230327150351)
